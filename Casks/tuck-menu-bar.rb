@@ -1,6 +1,6 @@
 cask "tuck-menu-bar" do
-  version "1.7.7,370"
-  sha256 "a5d92449f54819ba509c541045eeec2b681b982285299b2c3f7b99a678b34569"
+  version "1.7.8,372"
+  sha256 "b838653ce963761b299c5887fc3bbada07a84b39cb60cb8641ae171f6fc6a68b"
 
   url "https://usetuck.com/Tuck-#{version.csv.first}.dmg"
   name "Tuck"
