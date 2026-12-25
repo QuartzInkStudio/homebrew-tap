@@ -1,8 +1,10 @@
 name: Audit Casks
 
+# Runs once per change, on its pull request. Each run needs a hosted macOS runner, and a run
+# that gets none within 15 minutes is reported as failed. Start it by hand to check main.
 on:
-  push:
   pull_request:
+  workflow_dispatch:
 
 jobs:
   audit:
